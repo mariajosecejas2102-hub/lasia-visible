@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Lasia Visible 2026</title>
+
+        <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+
+        <main class="container">
+
+            <header>
+                <span class="edition">* LASIA 2026 *</span>
+                <h1>Amigo Invisible</h1>
+                <p class="subtitle">8 amigas · 8 regalos · 1 secreto</p>
+            </header>
+
+            <section class="game-panel">
+
+                <h2>Elige</h2>
+
+                <form id="sorteoForm">
+
+                    <label for="nombre">¿Quién eres?</label>
+
+                    <select id="nombre" required>
+                        <option value="">Selecciona tu nombre</option>
+                        <option value="Fifi">Fifi</option>
+                        <option value="Mjf">Mjf</option>
+                        <option value="Carmen">Carmen</option>
+                    </select>
+
+                    <label for="codigo">Código secreto</label>
+
+                    <input type="password"
+                           id="codigo"
+                           placeholder="Introduce tu código"
+                           autocomplete="off"
+                           required>
+
+                    <label for="destino">
+                        ¿Quién te tocó originalmente?
+                    </label>
+
+                    <select id="destino" required>
+                        <option value="">Selecciona una persona</option>
+                        <option value="Manuel">Manuel</option>
+                        <option value="Fifi">Fifi</option>
+                        <option value="Mjf">Mjf</option>
+                        <option value="Mjc">Mjc</option>
+                        <option value="Pablo">Pablo</option>
+                        <option value="Adri">Adri</option>
+                        <option value="Carmen">Carmen</option>
+                    </select>
+
+                    <button id="confirmar" type="submit">
+                        Confirmar
+                    </button>
+
+                </form>
+
+                <p id="mensaje" role="status"></p>
+
+            </section>
+
+            <footer>
+                <p>No se lo cuentes a nadie! ♡</p>
+                <p>Feliz lasia navidad </p>
+            </footer>
+
+        </main>
+
+    </body>
+</html>

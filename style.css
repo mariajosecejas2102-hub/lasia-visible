@@ -1,0 +1,151 @@
+:root {
+    --crema: #EEE9D5;
+    --verde: #ADBF9C;
+    --verde-oscuro: #405238;
+    --granate: #862F46;
+    --texto: #302B36;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--crema);
+    color: var(--texto);
+    font-family: 'Jersey 10', Arial, sans-serif;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.edition {
+    color: var(--verde-oscuro);
+    letter-spacing: 3px;
+    font-size: 20px;
+}
+
+h1 {
+    color: var(--granate);
+    font-size: clamp(54px, 12vw, 78px);
+    font-weight: normal;
+    line-height: 0.9;
+    margin: 20px 0;
+}
+
+.subtitle {
+    font-size: 21px;
+    margin: 0;
+}
+
+.game-panel {
+    background-color: var(--verde);
+    border: 3px solid var(--verde-oscuro);
+    box-shadow: 6px 6px 0 var(--verde-oscuro);
+    padding: 26px;
+}
+
+h2 {
+    font-weight: normal;
+    font-size: 32px;
+    text-align: center;
+    margin: 0 0 25px;
+    color: var(--granate);
+}
+
+label {
+    display: block;
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+input,
+select {
+    width: 100%;
+    background-color: var(--crema);
+    color: var(--texto);
+    border: 2px solid var(--verde-oscuro);
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 22px;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+input::placeholder {
+    color: #716A70;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid var(--granate);
+    outline-offset: 2px;
+}
+
+button {
+    width: 100%;
+    font-family: inherit;
+    font-size: 27px;
+    background-color: var(--granate);
+    color: var(--crema);
+    border: 2px solid var(--texto);
+    box-shadow: 4px 4px 0 var(--texto);
+    padding: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #692438;
+}
+
+button:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#mensaje {
+    text-align: center;
+    font-size: 22px;
+    line-height: 1.2;
+    margin-bottom: 0;
+}
+
+#mensaje:empty {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: var(--granate);
+}
+
+footer p {
+    margin: 5px;
+    font-size: 20px;
+}
+
+footer p:last-child {
+    color: var(--verde-oscuro);
+    font-size: 17px;
+}
+
